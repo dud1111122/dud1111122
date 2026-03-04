@@ -1,6 +1,5 @@
 ## Welcome to Joo's Github!
 
----
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31ewn35gyq6ltej7blu5fk7xyjhy&redirect=true">
