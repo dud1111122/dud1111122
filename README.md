@@ -1,9 +1,5 @@
 ## Welcome to Joo's Github!
 
-### My blog
-- <a href="https://dud1111122.github.io/" target="_blank">Joo's blog</a>
-under construction...
-
 ---
 
 <p align="center">
